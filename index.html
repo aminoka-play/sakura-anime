@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakura Anime - Anime Search</title>
+  <meta name="description" content="Search anime, browse genres, see ratings and trailers, save your favorites.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <radialGradient id="petalGrad" cx="50%" cy="100%" r="110%">
+        <stop offset="0" stop-color="#ff7fb0"/><stop offset=".55" stop-color="#ffc2da"/><stop offset="1" stop-color="#fff0f6"/>
+      </radialGradient>
+      <path id="petal" d="M0,0 C-10,-5 -11,-17 -3,-20 L0,-16.5 L3,-20 C11,-17 10,-5 0,0Z" fill="url(#petalGrad)" stroke="#ff8fb8" stroke-width=".6"/>
+      <g id="flower"><use href="#petal" transform="rotate(0)"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="4.2" fill="#ff9ec0"/><line x1="0" y1="0" x2="9.0" y2="0.0" stroke="#e0407f" stroke-width=".7"/><circle cx="9.0" cy="0.0" r="1.1" fill="#c2185b"/><line x1="0" y1="0" x2="6.4" y2="6.4" stroke="#e0407f" stroke-width=".7"/><circle cx="6.4" cy="6.4" r="1.1" fill="#c2185b"/><line x1="0" y1="0" x2="0.0" y2="9.0" stroke="#e0407f" stroke-width=".7"/><circle cx="0.0" cy="9.0" r="1.1" fill="#c2185b"/><line x1="0" y1="0" x2="-6.4" y2="6.4" stroke="#e0407f" stroke-width=".7"/><circle cx="-6.4" cy="6.4" r="1.1" fill="#c2185b"/><line x1="0" y1="0" x2="-9.0" y2="0.0" stroke="#e0407f" stroke-width=".7"/><circle cx="-9.0" cy="0.0" r="1.1" fill="#c2185b"/><line x1="0" y1="0" x2="-6.4" y2="-6.4" stroke="#e0407f" stroke-width=".7"/><circle cx="-6.4" cy="-6.4" r="1.1" fill="#c2185b"/><line x1="0" y1="0" x2="-0.0" y2="-9.0" stroke="#e0407f" stroke-width=".7"/><circle cx="-0.0" cy="-9.0" r="1.1" fill="#c2185b"/><line x1="0" y1="0" x2="6.4" y2="-6.4" stroke="#e0407f" stroke-width=".7"/><circle cx="6.4" cy="-6.4" r="1.1" fill="#c2185b"/></g>
+      <g id="bud"><ellipse cx="0" cy="-6" rx="4.6" ry="8" fill="#ff8fb8"/><ellipse cx="0" cy="-7" rx="2.6" ry="5.5" fill="#ffc2da"/></g>
+      <g id="branch">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M615,28 C525,48 432,70 352,132 S190,232 86,252" style="stroke:var(--bark)" stroke-width="13"/>
+          <path d="M520,52 C500,100 470,130 440,176" style="stroke:var(--bark)" stroke-width="7"/>
+          <path d="M432,80 C412,60 382,42 340,36" style="stroke:var(--bark)" stroke-width="6"/>
+          <path d="M352,132 C332,172 342,212 312,252" style="stroke:var(--bark)" stroke-width="7"/>
+          <path d="M252,190 C232,240 202,272 172,302" style="stroke:var(--bark)" stroke-width="6"/>
+          <path d="M182,216 C152,190 112,192 70,170" style="stroke:var(--bark)" stroke-width="5"/>
+          <path d="M592,46 C572,72 562,112 542,152" style="stroke:var(--bark)" stroke-width="6"/>
+          <path d="M440,176 C430,200 414,214 396,226" style="stroke:var(--bark)" stroke-width="4"/>
+          <path d="M615,28 C525,48 432,70 352,132 S190,232 86,252" style="stroke:var(--bark-hi)" stroke-width="3" opacity=".7" transform="translate(-1,-3)"/>
+        </g>
+        <use href="#flower" transform="translate(540,40) rotate(10) scale(1.1)"/><use href="#flower" transform="translate(470,66) rotate(40) scale(1.0)"/><use href="#flower" transform="translate(400,100) rotate(-20) scale(1.2)"/><use href="#flower" transform="translate(360,60) rotate(25) scale(0.9)"/><use href="#flower" transform="translate(338,34) rotate(5) scale(1.1)"/><use href="#flower" transform="translate(300,150) rotate(60) scale(1.15)"/><use href="#flower" transform="translate(262,198) rotate(-35) scale(1.0)"/><use href="#flower" transform="translate(205,220) rotate(15) scale(1.2)"/><use href="#flower" transform="translate(150,240) rotate(50) scale(1.0)"/><use href="#flower" transform="translate(100,252) rotate(-10) scale(1.25)"/><use href="#flower" transform="translate(448,168) rotate(30) scale(1.0)"/><use href="#flower" transform="translate(314,258) rotate(0) scale(1.1)"/><use href="#flower" transform="translate(176,304) rotate(70) scale(1.05)"/><use href="#flower" transform="translate(70,170) rotate(20) scale(1.0)"/><use href="#flower" transform="translate(538,152) rotate(-50) scale(0.95)"/><use href="#flower" transform="translate(398,224) rotate(15) scale(0.9)"/><use href="#flower" transform="translate(582,60) rotate(35) scale(0.9)"/><use href="#flower" transform="translate(240,168) rotate(5) scale(0.8)"/><use href="#bud" transform="translate(560,118) rotate(25)"/><use href="#bud" transform="translate(330,214) rotate(-20)"/><use href="#bud" transform="translate(120,196) rotate(-60)"/><use href="#bud" transform="translate(485,134) rotate(20)"/><use href="#bud" transform="translate(268,224) rotate(-10)"/>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Falling petals -->
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+
+  <!-- ===== Side menu (bottom bar on phones) ===== -->
+  <header class="topbar" id="topbar">
+    <a href="#" class="logo" id="logo">
+      <img src="logo.png" alt="Sakura Anime logo">
+      <span class="logo__text">Sakura<b>Anime</b></span>
+    </a>
+
+    <nav class="nav">
+      <button class="navbtn active" id="homeBtn" title="Home"><span class="ico">🏠</span><span class="label">Home</span></button>
+      <button class="navbtn" id="seasonBtn" title="Airing this season"><span class="ico">📅</span><span class="label">Season</span></button>
+      <button class="navbtn" id="randomBtn" title="Random anime"><span class="ico">🎲</span><span class="label">Random</span></button>
+      <button class="navbtn" id="favBtn" title="Favorites"><span class="ico">♥</span><span class="label">Favorites</span><span class="count" id="favCount">0</span></button>
+      <button class="navbtn" id="historyBtn" title="Search history"><span class="ico">🕘</span><span class="label">History</span></button>
+      <button class="navbtn navbtn--theme" id="themeBtn" title="Dark / light theme"><span class="ico">🌙</span><span class="label">Dark</span></button>
+    </nav>
+  </header>
+
+  <div class="page">
+
+    <!-- Sakura branches -->
+    <div class="branches" aria-hidden="true">
+      <svg class="branch branch--right" viewBox="0 0 600 400"><use href="#branch"/></svg>
+    </div>
+
+    <!-- ===== Search strip ===== -->
+    <div class="searchstrip">
+      <form class="search" id="searchForm" autocomplete="off">
+        <input type="text" id="searchInput" placeholder="Search anime..." aria-label="Search anime">
+        <button type="submit" class="btn btn--main">Search</button>
+      </form>
+    </div>
+
+    <!-- ===== Title page ===== -->
+    <section class="hero">
+      <p class="hero__small">Anime search</p>
+      <h1>Find your next<br><span>favorite anime</span></h1>
+      <p class="hero__text">Search thousands of series and movies, check ratings, watch trailers and save the ones you love.</p>
+    </section>
+
+    <main class="container">
+
+      <!-- Genre tabs -->
+      <section class="genres" id="genres" aria-label="Genres"></section>
+
+      <!-- Title + filters -->
+      <section class="toolbar">
+        <div>
+          <h2 id="sectionTitle">Popular anime</h2>
+          <p class="toolbar__count" id="count"></p>
+        </div>
+        <div class="filters">
+          <select id="typeSelect" aria-label="Type">
+            <option value="">All types</option>
+            <option value="tv">TV series</option>
+            <option value="movie">Movies</option>
+            <option value="ova">OVA</option>
+            <option value="ona">ONA</option>
+            <option value="special">Specials</option>
+          </select>
+          <select id="sortSelect" aria-label="Sort">
+            <option value="">Best match</option>
+            <option value="popularity" selected>Most popular</option>
+            <option value="score">Top rated</option>
+            <option value="start_date">Newest</option>
+            <option value="title">A – Z</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Loading / empty / error message -->
+      <div class="message" id="message" hidden></div>
+
+      <!-- Anime panels -->
+      <section class="grid" id="grid" aria-live="polite"></section>
+
+      <div class="more">
+        <button class="btn btn--main btn--big" id="moreBtn" hidden>Load more 🌸</button>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <svg class="branch branch--foot" viewBox="0 0 600 400" aria-hidden="true"><use href="#branch"/></svg>
+      <p>Made by <b>Amina Anarbaeva</b> · SCA-25B · Ala-Too International University</p>
+      <p class="footer__small">Data: <a href="https://anilist.co" target="_blank" rel="noopener">AniList API</a> · Font: Poppins, Lora</p>
+    </footer>
+  </div>
+
+  <!-- ===== Anime details window ===== -->
+  <div class="modal" id="modal">
+    <div class="modal__box" role="dialog" aria-modal="true">
+      <button class="modal__close" id="modalClose" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- ===== Search history window ===== -->
+  <div class="modal" id="historyModal">
+    <div class="modal__box modal__box--small" role="dialog" aria-modal="true">
+      <h2>Search history</h2>
+      <ul id="historyList"></ul>
+      <div class="modal__actions">
+        <button class="btn btn--ghost" id="clearHistoryBtn">Clear</button>
+        <button class="btn btn--main" id="closeHistoryBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Back to top" hidden>↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
