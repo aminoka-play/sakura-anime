@@ -8,7 +8,7 @@ A pink, delicate website for searching anime. Find series and movies, filter by 
 
 - **Live Demo:** https://aminoka-play.github.io/sakura-anime/
 - **GitHub:** https://github.com/aminoka-play/sakura-anime.git
-- **Figma Design:** https://www.figma.com/design/ThwWAdl9pOb0L6XxHjSX4g/%D0%97%D0%A8%D0%9A?node-id=0-1&t=XnXXiahL7AW2H37H-1
+- **Figma Design:** https://www.figma.com/design/ThwWAdl9pOb0L6XxHjSX4g/sakura-anime?node-id=0-1&t=XnXXiahL7AW2H37H-1
 - **Presentation:** https://canva.link/hvlex7uuhz45r68
 
 ## ✨ Features
